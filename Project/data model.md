@@ -1,0 +1,28 @@
+# Tables & Data Types
+- Events
+	- `title`: *string*
+	- `start`: *date-time*
+	- `end`: *date-time*
+	- `description`: *string*
+	- `img`: *string (blob url)*
+	- `hidden`: *boolean*
+- Games
+	- `title`: *string*
+	- `active`: *boolean*
+	- `description`: *string*
+	- `img`: *string (blob url)*
+	- `hidden`: *boolean*
+- Menu
+	- `title`: *string*
+	- `category`: *string (enumerable)*
+		- `"beer-on-tap"`
+		- `"beer-bottled"`
+		- `"seltzers"`
+		- `"cocktails"` or `"mixed-drinks"`
+		- `"soda"`
+		- `"non-alcoholic-other"`
+		- `"water"`
+		- `"snacks"` or `"food"`
+	- `price`: *integer* or *2-point float*
+	- `description`: *string - optional*
+	- `hidden`: *boolean*
